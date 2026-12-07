@@ -169,8 +169,8 @@ call s:hi("SpellBad", s:kanagawa11_gui, s:kanagawa0_gui, s:kanagawa11_term, "NON
 call s:hi("SpellCap", s:kanagawa13_gui, s:kanagawa0_gui, s:kanagawa13_term, "NONE", "undercurl", s:kanagawa13_gui)
 call s:hi("SpellLocal", s:kanagawa5_gui, s:kanagawa0_gui, s:kanagawa5_term, "NONE", "undercurl", s:kanagawa5_gui)
 call s:hi("SpellRare", s:kanagawa6_gui, s:kanagawa0_gui, s:kanagawa6_term, "NONE", "undercurl", s:kanagawa6_gui)
-call s:hi("Visual", "", s:kanagawa2_gui, "", s:kanagawa1_term, "", "")
-call s:hi("VisualNOS", "", s:kanagawa2_gui, "", s:kanagawa1_term, "", "")
+call s:hi("Visual", s:kanagawa6_gui, s:kanagawa2_gui, s:kanagawa6_term, s:kanagawa1_term, "", "")
+call s:hi("VisualNOS", s:kanagawa6_gui, s:kanagawa2_gui, s:kanagawa6_term, s:kanagawa1_term, "", "")
 
 "+- Vim 8 Terminal Colors -+
 if has('terminal')
