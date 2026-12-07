@@ -66,8 +66,14 @@ let g:kanagawa_uniform_diff_background = 0
 ----------------------------------------------
 
 ### Скриншотик.
+### Kanagawa Wave.
+![wave](./assets/screen-wave.png)
 
-![as](./assets/screen-1.png)
+### Kanagawa Dragon.
+![dragon](./assets/screen-dragon.png)
+
+### Kanagawa Lotus.
+![lotus](./assets/screen-lotus.png)
 
 -------------------------
 
