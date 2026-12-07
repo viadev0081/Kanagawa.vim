@@ -8,7 +8,7 @@
 #### vim-plug:
 ``` vim
 call plug#begin('~/.vim/plugged')
-    Plug 'deltadev-rsc/Kanagawa.vim'
+    Plug 'viadev0081/Kanagawa.vim'
 call plug#end()
 ```
 #### для остальных плагин менеджеров думаю вы знаете как ставить плагины.
